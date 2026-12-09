@@ -8,15 +8,15 @@
 
 <p>
   <a href="https://github.com/vitaxe">
-    <img src="https://api.iconify.design/simple-icons:github.svg?color=%23ffb7c5" width="20" valign="middle"/> GitHub
+    <img src="https://api.simplesvg.com/simple-icons/github.svg?color=%23ffb7c5" width="20" valign="middle" alt="GitHub"/> GitHub
   </a>
   &nbsp;•&nbsp;
   <a href="https://t.me/vitaxew_mewmew">
-    <img src="https://api.iconify.design/simple-icons:telegram.svg?color=%23ffb7c5" width="20" valign="middle"/> Telegram
+    <img src="https://api.simplesvg.com/simple-icons/telegram.svg?color=%23ffb7c5" width="20" valign="middle" alt="Telegram"/> Telegram
   </a>
   &nbsp;•&nbsp;
   <a href="https://youtube.com/@vitaxeseed6611">
-    <img src="https://api.iconify.design/simple-icons:youtube.svg?color=%23ffb7c5" width="20" valign="middle"/> YouTube
+    <img src="https://api.simplesvg.com/simple-icons/youtube.svg?color=%23ffb7c5" width="20" valign="middle" alt="YouTube"/> YouTube
   </a>
 </p>
 
