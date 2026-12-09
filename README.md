@@ -2,7 +2,7 @@
 
 # ‿̩͙⊱༒︎༻ HI, im vitaxe ༺༒︎⊰‿̩͙
 
-![gif](https://tenor.com/ru/view/remielle-zzz-ramiel-zzz-remielle-zenless-zone-zero-wink-gif-5186466915401785059)
+![gif]("https://tenor.com/ru/view/remielle-zzz-ramiel-zzz-remielle-zenless-zone-zero-wink-gif-5186466915401785059")
 
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
 
