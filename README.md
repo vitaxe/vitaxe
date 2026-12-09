@@ -1,17 +1,25 @@
 <div align="center">
 
-# ‿̩͙⊱༒︎༻ HI, im vitaxe ༺༒︎⊰‿̩͙
+<h1>‿̩͙⊱༒︎༻ HI, im vitaxe ༺༒︎⊰‿̩͙</h1>
 
-![gif]("https://tenor.com/ru/view/remielle-zzz-ramiel-zzz-remielle-zenless-zone-zero-wink-gif-5186466915401785059")
+<img src="https://tenor.com" alt="gif" width="250"/>
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+<p>⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔</p>
 
-<p align="center">
-  <a href="https://github.com/vitaxe"><img src="https://api.iconify.design/simple-icons:github.svg?color=%23ffb7c5" width="20" valign="middle"/> GitHub</a> &nbsp;•&nbsp;
-  <a href="https://t.me/vitaxew_mewmew"><img src="https://api.iconify.design/simple-icons:telegram.svg?color=%23ffb7c5" width="20" valign="middle"/> Telegram</a> &nbsp;•&nbsp;
-  <a href="https://youtube.com/@vitaxeseed6611"><img src="https://api.iconify.design/simple-icons:youtube.svg?color=%23ffb7c5" width="20" valign="middle"/> YouTube</a>
+<p>
+  <a href="https://github.com">
+    <img src="https://iconify.design" width="20" valign="middle"/> GitHub
+  </a>
+  &nbsp;•&nbsp;
+  <a href="https://t.me">
+    <img src="https://iconify.design" width="20" valign="middle"/> Telegram
+  </a>
+  &nbsp;•&nbsp;
+  <a href="https://youtube.com">
+    <img src="https://iconify.design" width="20" valign="middle"/> YouTube
+  </a>
 </p>
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+<p>⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔</p>
 
 </div>
